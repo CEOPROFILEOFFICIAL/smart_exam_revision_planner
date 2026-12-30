@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Exam Revision Planner</title>
+  <meta name="description" content="Plan exam revision by marks weightage, difficulty and days left. A free study planner for students." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>📚 Smart Exam Revision Planner</h1>
+    <p>Stop guessing what to study next. Add your topics with their marks
+       weightage and difficulty — the planner ranks them by priority and
+       builds today's revision list for you.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Add a topic</h2>
+      <form id="topic-form">
+        <label>Subject
+          <input name="subject" required placeholder="e.g. Database Systems" />
+        </label>
+        <label>Topic
+          <input name="topic" required placeholder="e.g. Normalization (1NF–BCNF)" />
+        </label>
+        <label>Exam date
+          <input name="examDate" type="date" required />
+        </label>
+        <label>Marks weightage (%)
+          <input name="weightage" type="number" min="1" max="100" value="20" required />
+        </label>
+        <label>Difficulty (1 = easy, 5 = hard)
+          <input name="difficulty" type="number" min="1" max="5" value="3" required />
+        </label>
+        <button type="submit">Add topic</button>
+      </form>
+      <p class="hint">Priority score = weightage × difficulty ÷ days left.
+         Higher score = revise first. This is the same idea as a priority
+         queue in Data Structures.</p>
+    </section>
+
+    <section class="card">
+      <h2>🎯 Today's revision list <span class="muted">(highest priority first)</span></h2>
+      <ol id="topic-list" class="topic-list"></ol>
+      <p id="empty-state" class="muted">No topics yet. Add your first topic above,
+         or <button type="button" id="load-sample" class="link-btn">load sample data</button>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Muskan Arifee · Data is saved in your browser (localStorage) — no account needed.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
