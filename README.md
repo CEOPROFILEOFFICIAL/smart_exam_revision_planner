@@ -62,4 +62,4 @@ HTML5 · CSS3 (custom properties, responsive grid) · Vanilla JavaScript
 
 ---
 
-Built by **Muskan Arifee**, BCS student at COMSATS University Abbottabad.
+Built by a BCS student at COMSATS University Abbottabad.
