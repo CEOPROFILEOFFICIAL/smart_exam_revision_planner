@@ -14,6 +14,12 @@
 A free, no-login web app that tells students **what to revise first** before
 final exams.
 
+## 🚀 Live demo
+
+**[smart-exam-revision-planner.vercel.app](https://smart-exam-revision-planner.vercel.app)**
+— open it, add your topics (or load the sample data), and today's revision
+list builds itself. Nothing to install, no account needed.
+
 ## The problem
 
 Before finals, a student has many topics and only a few days. Most students
@@ -64,12 +70,22 @@ node test.js   # → All tests passed ✔
 HTML5 · CSS3 (custom properties, responsive grid) · Vanilla JavaScript
 (ES6+, `localStorage`, event delegation, pure testable functions)
 
+## Project structure
+
+```
+smart_exam_revision_planner/
+├── index.html    # Page structure: add-topic form + revision list
+├── styles.css    # Responsive styling (custom properties, grid)
+├── app.js        # Priority scoring, ranking, localStorage, rendering
+└── test.js       # Node.js tests for the ranking logic
+```
+
 ## Roadmap
 
 - [ ] Spaced-repetition reminders (revise again after 1 / 3 / 7 days)
 - [ ] Daily study-time budget split across top topics
 - [ ] Export / import plan as JSON to share with classmates
-- [ ] Deploy live (Vercel / GitHub Pages)
+- [x] Deploy live on Vercel
 
 ---
 
